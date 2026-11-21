@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Bridge Blog – Chelsea match reviews</title>
+<meta property="og:site_name" content="The Bridge Blog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Bridge Blog","alternateName":["Bridge Blog","TBB"],"url":"https://charliedei.github.io/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEF2F8;--surface:#FFFFFF;--ink:#0B1B3A;--muted:#51607D;--blue:#034694;--on-blue:#FFFFFF;--gold:#C9A24A;--line:#CBD5E6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#08132B;--surface:#0F1E40;--ink:#E9EEF8;--muted:#9AA9C7;--blue:#1B5FC4;--gold:#D9B45E;--line:#233459}}
-:root[data-theme="dark"]{--bg:#08132B;--surface:#0F1E40;--ink:#E9EEF8;--muted:#9AA9C7;--blue:#1B5FC4;--gold:#D9B45E;--line:#233459}
+:root{--bg:#EEF2F8;--surface:#FFFFFF;--ink:#0B1B3A;--muted:#51607D;--blue:#034694;--on-blue:#FFFFFF;--gold:#C9A24A;--line:#CBD5E6;--red:#B3342B;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#08132B;--surface:#0F1E40;--ink:#E9EEF8;--muted:#9AA9C7;--blue:#1B5FC4;--gold:#D9B45E;--line:#233459;--red:#E0584D}}
+:root[data-theme="dark"]{--bg:#08132B;--surface:#0F1E40;--ink:#E9EEF8;--muted:#9AA9C7;--blue:#1B5FC4;--gold:#D9B45E;--line:#233459;--red:#E0584D}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
@@ -58,6 +60,22 @@ h2.sec{font-size:1.55rem;margin:44px 0 14px;letter-spacing:-.01em}
 .rl .mom .nm::after{content:" ★";color:var(--gold)}
 .sub{padding:8px 14px;font-family:'Bricolage Grotesque',sans-serif;font-size:.78rem;color:var(--muted);background:var(--bg);text-transform:uppercase;letter-spacing:.06em}
 .note{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+.subt{margin:0 0 16px;color:var(--muted);font-size:.98rem}
+.list{display:grid;gap:12px}
+.arch{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;background:var(--surface);border-left:6px solid var(--blue);border-radius:4px;padding:14px 18px;text-decoration:none;transition:transform .15s}
+a.arch:hover{transform:translateX(3px)}
+.arch.L{border-left-color:var(--red)}
+.arch.D{border-left-color:var(--gold)}
+.d{font-family:'Bricolage Grotesque',sans-serif;text-align:center;line-height:1}
+.d b{display:block;font-size:1.9rem;font-weight:800}
+.d span{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.am h3{margin:0;font-size:1.15rem;line-height:1.25}
+.meta{margin:2px 0 0;font-family:'Bricolage Grotesque',sans-serif;font-size:.85rem;color:var(--muted)}
+.asum{margin:6px 0 0;font-size:.95rem;line-height:1.5}
+.chip{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--blue)}
+.L .chip{background:var(--red)}
+.D .chip{background:var(--gold);color:#0B1B3A}
+@media (max-width:560px){.arch{grid-template-columns:52px 1fr}.chip{display:none}}
 footer{margin:60px 0 28px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:18px}
 @media (max-width:860px){.layout{grid-template-columns:1fr;gap:0}.hero{padding:28px 22px}}
 </style>
@@ -66,7 +84,7 @@ footer{margin:60px 0 28px;color:var(--muted);font-size:.9rem;border-top:1px soli
 <div class="wrap">
 <header class="top">
   <a class="brand" href="#top" id="top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" style="fill:var(--blue)"/><circle cx="20" cy="20" r="17" fill="none" stroke="#D9B45E" stroke-width="1"/><text x="20" y="25" text-anchor="middle" font-family="Bricolage Grotesque,Arial,sans-serif" font-weight="800" font-size="13" letter-spacing="-.5" fill="#FFFFFF">TBB</text></svg>The Bridge Blog</a>
-  <nav aria-label="Main"><a href="#recap">Recap</a><a href="#points">Talking points</a><a href="#ratings">Ratings</a></nav>
+  <nav aria-label="Main"><a href="#recap">Recap</a><a href="#points">Talking points</a><a href="#ratings">Ratings</a><a href="#archive">Archive</a></nav>
 </header>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="shirt" viewBox="0 0 24 24"><path d="M8 2 2 6l2.5 4 2-1v12h11V9l2 1L22 6l-6-4c-.5 2-2.2 3-4 3S8.5 4 8 2Z"/></symbol></svg>
@@ -94,44 +112,59 @@ footer{margin:60px 0 28px;color:var(--muted);font-size:.9rem;border-top:1px soli
   </aside>
 </div>
 
+<section id="archive">
+  <h2 class="sec">Previous reviews</h2>
+  <p class="subt">Every past match stays online. Click one to read the full review.</p>
+  <div class="list">
+    <a class="arch L" href="sunderland-chelsea.html">
+      <div class="d"><b>8</b><span>Nov</span></div>
+      <div class="am"><h3>Sunderland 1–0 Chelsea</h3><p class="meta">Premier League · Stadium of Light</p><p class="asum">An Enzo Le Fee penalty settles a match marred by refereeing decisions.</p></div>
+      <span class="chip" title="Loss">L</span>
+    </a>
+  </div>
+</section>
+
 <footer>© 2026 The Bridge Blog. An independent fan site, not affiliated with Chelsea Football Club.</footer>
 </div>
 
 <script>
 /* EDIT THIS BLOCK for each match. Player format: [name, rating (or null), comment] */
 const M={
-  comp:"Premier League · Stadium of Light",
-  home:"Sunderland", away:"Chelsea", hs:1, as:0,
+  comp:"Premier League · Stamford Bridge · 21 Nov",
+  home:"Chelsea", away:"Leeds", hs:1, as:4,
   title:"Match review",
   recap:[
-    "Chelsea travelled to the Stadium of Light looking to build on last week’s 2–0 victory over Manchester United. Still without starting keeper Emi Martinez and star striker Joao Pedro, the Blues made two changes to their lineup, with Acheampong and Estevao making way for Chavarria and Henderson. Despite hopes of heading into the international break on a high, an Enzo Le Fee penalty would prove to be the difference in a match marred by refereeing decisions. It was a tale of two calls: the first a rash challenge by Luke O’Nein on Cole Palmer that went unpunished, while ten minutes later Levi Colwill was adjudged to have fouled Brian Brobbey in an incident that appeared to show grappling by both players.",
-    "Despite dominating possession, Chelsea failed to sustain periods of pressure on the Sunderland goal. Headed chances for Morgan Rogers and Danny Welbeck were flashes of promise in an otherwise drab attacking performance against the league’s bottom side. Levi Colwill struggled to handle Brobbey’s physicality, prompting a half-time change as Moises Caicedo was asked to fill in at centre-half. While Caicedo performed admirably out of position, the Sunderland game will sound the alarm bells as Leeds United and the physical frame of Dominic Calvert-Lewin visit the Bridge after the international break."
+    "Looking for a positive return to league action after the international break, Chelsea took on Leeds at Stamford Bridge in what is normally a fiery fixture. Martinez and Acheampong came back from injury to make the starting lineup, joining Estevao and Emegha in 4 alterations from the defeat at Sunderland. When the sides met in the league cup in September, the Blues came from 2 goals down to win a manic affair 6–3. Today, in a similarly hectic match, Leeds were good value for the 3 points in a dominant 4–1 display.",
+    "Chelsea took the lead through a fine left-footed strike by Emegha, on his first Premier League start, after some good play by Rogers around the halfway line. This was quickly snuffed out as Acheampong was caught out by a looping ball, with Okafor taking full advantage as he slid the ball into the bottom left corner. The turning point of the match, however, came 5 minutes earlier, as Caicedo was replaced by Henderson after being unable to shake off a knock sustained during a challenge with James Justin. Without his physical presence, Leeds’ midfield trio dominated proceedings, winning duels, second balls and penning Chelsea in on the press.",
+    "This dominance paid dividends early in the second half as Leeds piled crosses, set pieces and long throw-ins into the Chelsea box. A Calvert-Lewin penalty and a second for Noah Okafor left Leeds in a commanding position. Chelsea did not sustain any pressure on the Leeds goal in the second half, failing to seriously trouble James Trafford. Leeds put the final nail in the coffin in added time as Brenden Aaronson chopped back onto his left and rolled the ball between Martinez’s legs as the boos rang around a half-empty Stamford Bridge.",
+    "While things had seemed positive for Xabi Alonso early in his tenure, losses to Spurs and Leeds at home have begun to sour his relationship with the Stamford Bridge faithful. He will be praying Caicedo’s injury is only minor, as the Blues travel to the City Ground for Friday Night Football."
   ],
   points:[
-    ["Jared Gilet and VAR",["Unfortunately, it is impossible to talk about this weekend’s fixture without mentioning the performance of the refereeing team. Not only was Cole Palmer not awarded a penalty, as the foul was deemed to be outside the area, but referee Jared Gilet decided the challenge did not warrant a foul despite having a perfect view of the incident. However, when Brobbey went down in the penalty area, Gilet wasted no time whistling for a penalty. While Pedro Neto received a yellow card for his complaints over a soft foul committed on Sunderland left-back Reinildo, Brian Brobbey, a player already cautioned, was not met with the same punishment after complaints over a foul awarded to Caicedo. The incompetence was not one-sided, as Rogers was fortunate to escape punishment after an off-the-ball knee on Trai Hume. A much longer article could be written analysing the numerous decisions made by Gilet in an overall abysmal performance by the Australian."]],
-    ["The Joao Pedro Problem",["Chelsea have been without their Brazilian number nine in four league matches this season. The results have been damning: three losses, three failures to score, with the only goals and win coming against the worst Man United team in half a century. Even with the summer signings of Welbeck and Emegha, Alonso has opted to employ a false nine in the last three league matches. What does this say for Chelsea’s squad building? The manager does not trust his backup options, and without Joao Pedro, the team looks completely toothless in attack. Whether Chelsea will be back in the market for a centre-forward in January remains to be seen."]],
-    ["Colwill Calamity",["The defensive problems of last season were in part put down to the injury and failure to replace Levi Colwill. His ball-playing abilities and organisation of the back line are why some Chelsea fans consider him not only the best in his position in the current squad but a potential future captain of the club. Yet, his struggles against Brobbey may have highlighted a weakness in his game. While Brobbey has caused issues for centre-halves across the country, both Caicedo and Fofana were able to handle the Dutchman’s physical prowess on the day. Although Colwill can still have a bright future at the club, this will go down as one of his worst performances in a Chelsea shirt and should serve as a warning with the likes of Delap and Calvert-Lewin to come after the break."]],
-    ["Positive signs for Belgian Blues",["In a game lacking in positives for Chelsea, the performance of Mike Penders and the continued fitness of Romeo Lavia can give some solace to Blues fans. After a dreadful error against Spurs, Penders has shown signs of being the world-class shot-stopper he has been tipped to become. He made an excellent close-range save from a Wilson Isidor shot, while his distribution and general play were assured. Long may it continue.","Coming off the back of a Man of the Match performance against Manchester United, Lavia failed to reach the same heights in this week’s match. However, he managed well in a physical midfield battle and has now completed back-to-back 90 minutes. In combination with Caicedo, Lavia completes one of the strongest midfield pivots in the league. With the Blues likely to return to the midfield market in January, is a marquee signing necessary?"]]
+    ["Can’t cope without Caicedo",["On the ball, Chelsea set up in a 3-2-5 with Caicedo and Lavia in a midfield pivot and Estevao and Chavarria holding the width. In this set-up, Chelsea controlled the opening 20 minutes and looked comfortable. However, once the Ecuadorian came off, Henderson was unable to replicate his duel-winning ability and ball-playing in build-up. As a result, Chelsea were unable to progress the ball through the middle of the pitch and consistently went long to Rogers or Emegha. In isolation, this may have been manageable, but Henderson’s lack of mobility meant they also got nowhere near the second ball. Leeds were therefore able to sustain periods of play in the Chelsea half and win set-piece situations. If Caicedo is out for a significant period, Chelsea will struggle to keep the ball against anyone."]],
+    ["Alonso fails to adapt",["While the loss of Caicedo was unfortunate, it was painfully obvious that without him Chelsea’s set-up wasn’t working. Yet, similarly to the Tottenham match, Alonso failed to make changes while the game was still there to be won. At half-time, he could’ve matched up to Leeds’ back 5 or put another body in midfield. Alonso had to change something, yet he did nothing. A full-strength Chelsea with Caicedo, James and Joao Pedro on the pitch can compete with anyone in Europe. But Alonso has to be more adaptable in their absence. His lack of a plan B is becoming increasingly worrying."]],
+    ["Oldies not goldies",["The signings of Welbeck and Henderson raised eyebrows this summer as Chelsea looked to add experience to the squad. Both started well, scoring against Leeds and Bournemouth respectively, but have since shown their age rather than experience. Henderson is no longer able to screen a back 4 in the absence of Caicedo or James and lacks the ball-playing ability to make up for his lack of mobility. He should have a role in the squad but is seeing far too many minutes in the league. Likewise, while it is understandable that Welbeck can no longer stretch defences in behind, his hold-up and link-up play are not good enough to justify it. After what Emegha showed today, Welbeck’s minutes should be limited for the foreseeable future."]],
+    ["A solution to the Joao Pedro Problem?",["The one real positive that can be taken from today was the performance of Emmanuel Emegha on his first start. Last season, Liam Delap drove Chelsea fans crazy as he was overly aggressive in duels and constantly gave away cheap free kicks. By contrast, Emegha competed well against Leeds’ centre-backs, stretched the game with good runs in behind and provided a real outlet in the first half. He topped it off with an excellent finish past Trafford at the near post. Chelsea have struggled without Joao Pedro, but Emegha could prove to be a good option in his absence."]]
   ],
-  /* 4-3-3, goalkeeper first, each row left to right */
+  /* 4-2-3-1, goalkeeper first, each row left to right */
   xi:[
-    [["Penders",7.5,"A strong performance, including a great save from Isidor. He continues to grow as a Chelsea player."]],
-    [["Palestra",4.5,"A poor performance from the Italian. He did not enjoy the physicality of the match and, despite some good runs in behind, provided little quality in the final third."],
-     ["Fofana",6.5,"After a dismal performance against Manchester United last week, the Frenchman was much improved and put a decent account of himself in a tricky fixture."],
-     ["Colwill",3,"Hooked at half-time and replaced by Caicedo. All that needs to be said."],
-     ["Chavarria",6,"Similar to Fofana, Chavarria competed well against an aggressive Sunderland team. Lacked quality in the final third."]],
-    [["Lavia",6.5,"A solid yet unspectacular performance. Great to see him complete another match."],
-     ["Henderson",5,"Put at the top of the press again today with little success. Lacked quality on the ball and failed to impact the game."],
-     ["Caicedo",7.5,"Along with Penders, Caicedo was a standout performer for the Blues. He was excellent in the second half and dealt with Brobbey well."]],
-    [["Palmer",5,"Should have been awarded a penalty in the first half, but poor otherwise. Needs to step up in the absence of Joao Pedro."],
-     ["Neto",5.5,"Feels harsh considering he was given the graveyard shift at false nine. Did his best but did not influence the game."],
-     ["Rogers",4,"Missed opportunity with a header in the first half and lucky to get away with kneeing Trai Hume. His worst performance in a blue shirt."]]
+    [["Martinez",5,"Could’ve done better with Leeds’ fourth but fault lies elsewhere."]],
+    [["Acheampong",5,"Today highlighted the best and worst of Acheampong. Fantastic ball carrying and looked confident in possession, but misjudged the ball for Leeds’ first."],
+     ["Colwill",4.5,"Similar issues to Sunderland. Struggled against Calvert-Lewin’s physicality and was the leader of a flaky backline."],
+     ["Fofana",4.5,"Chaotic in defensive actions. Both he and Colwill struggled to deal with balls into the box."],
+     ["Chavarria",4,"Couldn’t handle Bogle running at him and didn’t enjoy the aggressive Leeds approach. Poor performance."]],
+    [["Lavia",6,"Left with an impossible task after Caicedo came off. Looked to progress the ball against a persistent Leeds press and competed well."],
+     ["Caicedo",null,"Came off early through injury and Chelsea capitulated without him."]],
+    [["Estevao",5,"Tried to create something first half but was too predictable coming in onto his left foot."],
+     ["Palmer",5,"Quiet overall as Chelsea went long over the top of him a lot. Tried to help build up play second half to no avail."],
+     ["Rogers",5.5,"Fantastic play for the first goal but gave away the penalty with an unnecessary handball. Often left with 2 or 3 players to beat which limited his impact."]],
+    [["Emegha",7.5,"Chelsea’s best player. Impressive all round performance and a good goal."]]
   ],
   subs:[
-    ["Estevao",6,"Tried to create something and put in a great cross for Welbeck’s late chance. Would like to see him from the start."],
-    ["Welbeck",4.5,"Maybe harsh, considering he only had half an hour. Missed a golden opportunity in a game of few chances. Did not press well or win his duels. Would like to see Emegha come on ahead of him in future games."],
-    ["Quenda",null,"Had an attempt at goal but not given the time to impact the game."],
-    ["Emegha",null,"Cynically fouled during a late counter-attack. Needs more minutes in the future."]
+    ["Henderson",3.5,"Couldn’t keep up with the running power of Leeds and was poor on the ball. Being asked to do too much and play too many minutes."],
+    ["Neto",5,"Had some good moments but no overall real threat."],
+    ["Welbeck",4,"Was sluggish and link up play was poor. Firmly third choice after today."],
+    ["Gusto",5,"Made some good runs forward but very poor on the ball in the final third."],
+    ["Quenda",5,"Brought on out of position. Didn’t do much wrong but failed to have a significant impact."]
   ]
 };
 
@@ -146,10 +179,10 @@ $('pts').innerHTML=M.points.map(p=>`<li><h3>${p[0]}</h3>${p[1].map(t=>`<p>${t}</
 
 const all=[...M.xi.flat(),...M.subs];
 const best=Math.max(...all.map(p=>p[1]??0));
-const ys=[11,36,61,85];let k=0;
+const ys=M.xi.map((_,r)=>11+r*76/(M.xi.length-1));let k=0;
 M.xi.forEach((row,r)=>{
   const d=document.createElement('div');d.className='row';d.style.top=ys[r]+'%';
-  d.innerHTML=row.map(p=>`<button class="pl${r===0?' gk':''}" data-i="${k++}" aria-label="${p[0]}, rating ${p[1]}"><svg class="shirt" viewBox="0 0 24 24"><use href="#shirt"/></svg><span class="b">${p[0]}<i>${p[1]}</i></span></button>`).join('');
+  d.innerHTML=row.map(p=>`<button class="pl${r===0?' gk':''}" data-i="${k++}" aria-label="${p[0]}, rating ${p[1]??'N/A'}"><svg class="shirt" viewBox="0 0 24 24"><use href="#shirt"/></svg><span class="b">${p[0]}<i>${p[1]??'N/A'}</i></span></button>`).join('');
   $('pitch').appendChild(d);
 });
 let html='';
